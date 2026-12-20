@@ -2,6 +2,7 @@
 End-to-end analysis of an online furniture store's sessions and sales: data extraction from Google BigQuery with SQL, exploratory and statistical analysis in Python (Google Colab), and an interactive Tableau Public dashboard.
 
 **Project link:** https://colab.research.google.com/drive/1Y0C2i5LFqyPU8ByMTSPY0WNzmf11x25o?usp=sharing
+
 **Tableau dashboard:** [Business Performance dashboard](https://public.tableau.com/views/BusinessPerformanceAnalysis_17977068718120/BusinessPerformance?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 [User Behavior dashboard](https://public.tableau.com/views/UserBehaviorAnalysis_17977069653250/UserBehavior?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
